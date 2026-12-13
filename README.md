@@ -222,12 +222,10 @@ The full 12-slide academic presentation covering Introduction, Literature Survey
 
 Developed as a Mini Project in the **Department of Computer Science & Engineering (AI & ML)**, **Raj Kumar Goel Institute of Technology (RKGIT)**.
 
-| Team Member | Roll Number |
-| :--- | :--- |
-| **Harsh Pal** | `2500331530130` |
-| **Harsh Saini** | `2500331530133` |
-| **Harsh Vardhan** | `2500331530134` |
-| **Harsh Vats** | `2500331530135` |
+- **Harsh Pal**
+- **Harsh Saini**
+- **Harsh Vardhan**
+- **Harsh Vats**
 
 **Faculty Guide:** Ms. Neha Tomar, *Assistant Professor*
 
